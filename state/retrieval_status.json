@@ -1,40 +1,39 @@
 {
-  "date": "2026-12-10",
-  "attempted_at": "2026-12-10T15:09:05.385414+00:00",
+  "date": "2026-12-12",
+  "attempted_at": "2026-12-11T16:11:31.015660+00:00",
   "start": "2026-10-28",
   "complete": false,
   "phase": "failed",
   "sources": {
-    "Europe PMC / 线粒体生物学": {
+    "Europe PMC / 秀丽隐杆线虫": {
       "status": "failed",
       "error": "TimeoutError",
       "fetched": 0
-    },
-    "Europe PMC / 秀丽隐杆线虫": {
-      "status": "ok",
-      "fetched": 3279,
-      "available": 3274,
-      "query": "(TITLE_ABS:\"Caenorhabditis elegans\" OR TITLE_ABS:\"C. elegans\" OR TITLE_ABS:\"C elegans\") AND (FIRST_PDATE:[2026-10-28 TO 2026-12-10] OR FIRST_IDATE:[2026-10-28 TO 2026-12-10] OR UPDATE_DATE:[2026-10-28 TO 2026-12-10]) AND (SRC:MED OR SRC:PMC OR SRC:PPR)"
-    },
-    "biorxiv": {
-      "status": "partial",
-      "fetched": 3000,
-      "available": 10260
-    },
-    "medrxiv": {
-      "status": "ok",
-      "fetched": 2734,
-      "available": 2734
     },
     "Europe PMC / 脂质生物学": {
       "status": "failed",
       "error": "TimeoutError",
       "fetched": 0
     },
+    "Europe PMC / 线粒体生物学": {
+      "status": "failed",
+      "error": "HTTP 500",
+      "fetched": 0
+    },
+    "medrxiv": {
+      "status": "ok",
+      "fetched": 2804,
+      "available": 2804
+    },
+    "Research Square / Crossref": {
+      "status": "partial",
+      "fetched": 10000,
+      "available": 26998
+    },
     "Crossref期刊 / 线粒体生物学": {
       "status": "partial",
-      "fetched": 1537,
-      "available": 2374,
+      "fetched": 1557,
+      "available": 2466,
       "family": "crossref",
       "topics": [
         "mitochondria"
@@ -43,7 +42,7 @@
         {
           "status": "partial",
           "fetched": 1000,
-          "available": 1837,
+          "available": 1909,
           "query": "mitochondrial",
           "family": "crossref",
           "topics": [
@@ -52,8 +51,8 @@
         },
         {
           "status": "ok",
-          "fetched": 299,
-          "available": 299,
+          "fetched": 311,
+          "available": 311,
           "query": "mitochondria",
           "family": "crossref",
           "topics": [
@@ -62,8 +61,8 @@
         },
         {
           "status": "ok",
-          "fetched": 238,
-          "available": 238,
+          "fetched": 246,
+          "available": 246,
           "query": "mitophagy",
           "family": "crossref",
           "topics": [
@@ -74,8 +73,8 @@
     },
     "Crossref期刊 / 秀丽隐杆线虫": {
       "status": "ok",
-      "fetched": 183,
-      "available": 183,
+      "fetched": 188,
+      "available": 188,
       "family": "crossref",
       "topics": [
         "celegans"
@@ -83,8 +82,8 @@
       "queries": [
         {
           "status": "ok",
-          "fetched": 183,
-          "available": 183,
+          "fetched": 188,
+          "available": 188,
           "query": "Caenorhabditis elegans",
           "family": "crossref",
           "topics": [
@@ -93,10 +92,15 @@
         }
       ]
     },
+    "biorxiv": {
+      "status": "partial",
+      "fetched": 3000,
+      "available": 10709
+    },
     "Crossref期刊 / 衰老与长寿": {
       "status": "partial",
-      "fetched": 1996,
-      "available": 3734,
+      "fetched": 2033,
+      "available": 3880,
       "family": "crossref",
       "topics": [
         "aging"
@@ -105,7 +109,7 @@
         {
           "status": "partial",
           "fetched": 1000,
-          "available": 2738,
+          "available": 2847,
           "query": "aging",
           "family": "crossref",
           "topics": [
@@ -114,8 +118,8 @@
         },
         {
           "status": "ok",
-          "fetched": 272,
-          "available": 272,
+          "fetched": 277,
+          "available": 277,
           "query": "longevity",
           "family": "crossref",
           "topics": [
@@ -124,8 +128,8 @@
         },
         {
           "status": "ok",
-          "fetched": 523,
-          "available": 523,
+          "fetched": 544,
+          "available": 544,
           "query": "senescence",
           "family": "crossref",
           "topics": [
@@ -134,8 +138,8 @@
         },
         {
           "status": "ok",
-          "fetched": 201,
-          "available": 201,
+          "fetched": 212,
+          "available": 212,
           "query": "lifespan",
           "family": "crossref",
           "topics": [
@@ -146,8 +150,8 @@
     },
     "Crossref期刊 / 脂质生物学": {
       "status": "partial",
-      "fetched": 2544,
-      "available": 9885,
+      "fetched": 2564,
+      "available": 10122,
       "family": "crossref",
       "topics": [
         "lipids"
@@ -156,7 +160,7 @@
         {
           "status": "partial",
           "fetched": 1000,
-          "available": 2219,
+          "available": 2279,
           "query": "lipid",
           "family": "crossref",
           "topics": [
@@ -186,7 +190,7 @@
         {
           "status": "partial",
           "fetched": 1000,
-          "available": 7122,
+          "available": 7279,
           "query": "fatty acid",
           "family": "crossref",
           "topics": [
@@ -195,8 +199,8 @@
         },
         {
           "status": "ok",
-          "fetched": 508,
-          "available": 508,
+          "fetched": 528,
+          "available": 528,
           "query": "cholesterol",
           "family": "crossref",
           "topics": [
@@ -204,11 +208,6 @@
           ]
         }
       ]
-    },
-    "Research Square / Crossref": {
-      "status": "partial",
-      "fetched": 10000,
-      "available": 26210
     },
     "RSS / Nature": {
       "status": "ok",
@@ -224,8 +223,8 @@
           "content_type": "application/rss+xml; charset=utf-8",
           "content_encoding": "",
           "final_url": "https://www.nature.com/nature.rss",
-          "bytes": 130907,
-          "sha256": "035f4946b56b6140d2c434b858c908ca94223c3f00fc65df67ff6ecb22563f75",
+          "bytes": 130119,
+          "sha256": "bc7ca7f03511ba67afb227b2972da619d3f487199797b7fa5eff6c83104d8016",
           "looks_like_html": false,
           "result": "ok"
         }
@@ -245,8 +244,8 @@
           "content_type": "application/rss+xml; charset=utf-8",
           "content_encoding": "",
           "final_url": "https://www.nature.com/ncomms.rss",
-          "bytes": 17802,
-          "sha256": "e28d9612f31a7b8adbabe27149d392d3e6c1850dff2b88ab0f465e7cb5769fdb",
+          "bytes": 18513,
+          "sha256": "a8d1f4c6a2cade9821fc2804a3a05eee74b8cd3389c055a6c9cd2cb7f1315bdb",
           "looks_like_html": false,
           "result": "ok"
         }
@@ -266,8 +265,8 @@
           "content_type": "application/rss+xml; charset=utf-8",
           "content_encoding": "",
           "final_url": "https://www.nature.com/ncb.rss",
-          "bytes": 17108,
-          "sha256": "ea991efd63b4d1d5f8a4f2968c50c460f99ababffa575c22308d61bb0a84b17d",
+          "bytes": 17525,
+          "sha256": "06d4c19767456db37686801e4451ed46bc60997173ff5f5e3100a6bec91bc186",
           "looks_like_html": false,
           "result": "ok"
         }
@@ -287,8 +286,8 @@
           "content_type": "application/rss+xml; charset=utf-8",
           "content_encoding": "",
           "final_url": "https://www.nature.com/nataging.rss",
-          "bytes": 16113,
-          "sha256": "9f461368e10da0f33748bd76ba3251ddde54c479de15a5e0f4630ad7f7669002",
+          "bytes": 16202,
+          "sha256": "6e911b2f5f4b1209964b47cc6c1bd65d49bbb4f15cf4981b4dfe5dc35b666819",
           "looks_like_html": false,
           "result": "ok"
         }
@@ -329,8 +328,8 @@
           "content_type": "application/rss+xml; charset=utf-8",
           "content_encoding": "",
           "final_url": "https://www.nature.com/nrm.rss",
-          "bytes": 15165,
-          "sha256": "ecc5dd05784d478b5e2e1dac1c1fce5c4aee29cfc9acff869bd4840916e1c85c",
+          "bytes": 15279,
+          "sha256": "7d8a0dd8c6bc93bfff780f41d6b82b2fe0d0b4586467c75b2e0650dd707f7443",
           "looks_like_html": false,
           "result": "ok"
         }
@@ -350,8 +349,8 @@
           "content_type": "application/rss+xml; charset=utf-8",
           "content_encoding": "",
           "final_url": "https://www.nature.com/nrendo.rss",
-          "bytes": 15014,
-          "sha256": "9665c2485e6a23a3d2074dd92dceee10ec5d1c86127835cf2f6066e0537a869a",
+          "bytes": 14621,
+          "sha256": "38edf33a5716e4513bdb2ef0c62eab0ca947f58bd6f621329aa325bdc03bfacb",
           "looks_like_html": false,
           "result": "ok"
         }
@@ -476,8 +475,8 @@
           "content_type": "text/xml",
           "content_encoding": "",
           "final_url": "https://elifesciences.org/rss/recent.xml",
-          "bytes": 254512,
-          "sha256": "8511455067f08ebf84acf195cca99a63d59c50abc754de193014fe8ab136ccce",
+          "bytes": 254607,
+          "sha256": "0a8b6e2a07f009c2817af412ce750e8e91be4b1ac08cbcb8b47ea1c2df855573",
           "looks_like_html": false,
           "result": "ok"
         }
@@ -485,9 +484,9 @@
     },
     "PubMed / 四方向": {
       "status": "partial",
-      "fetched": 9997,
-      "available": 28470,
-      "query": "(mitochondri*[Title/Abstract] OR mitophagy[Title/Abstract] OR OXPHOS[Title/Abstract] OR \"oxidative phosphorylation\"[Title/Abstract] OR UPRmt[Title/Abstract] OR mtDNA[Title/Abstract] OR cristae[Title/Abstract] OR cardiolipin[Title/Abstract] OR \"Caenorhabditis elegans\"[Title/Abstract] OR \"C. elegans\"[Title/Abstract] OR \"C elegans\"[Title/Abstract] OR aging[Title/Abstract] OR ageing[Title/Abstract] OR longevity[Title/Abstract] OR lifespan[Title/Abstract] OR \"life span\"[Title/Abstract] OR healthspan[Title/Abstract] OR \"health span\"[Title/Abstract] OR senescence[Title/Abstract] OR senescent[Title/Abstract] OR geroscience[Title/Abstract] OR rejuvenation[Title/Abstract] OR \"biological age\"[Title/Abstract] OR \"epigenetic age\"[Title/Abstract] OR \"aging clock\"[Title/Abstract] OR lipid*[Title/Abstract] OR phospholipid*[Title/Abstract] OR phosphoinositide*[Title/Abstract] OR PIP2[Title/Abstract] OR PIP3[Title/Abstract] OR sphingolipid*[Title/Abstract] OR ceramide*[Title/Abstract] OR \"fatty acid*\"[Title/Abstract] OR cholesterol[Title/Abstract] OR sterol*[Title/Abstract] OR triglyceride*[Title/Abstract] OR cardiolipin[Title/Abstract]) AND ((\"2026-10-28\"[Date - Publication] : \"2026-12-10\"[Date - Publication]) OR (\"2026-10-28\"[Entrez Date] : \"2026-12-10\"[Entrez Date]))",
+      "fetched": 9991,
+      "available": 29331,
+      "query": "(mitochondri*[Title/Abstract] OR mitophagy[Title/Abstract] OR OXPHOS[Title/Abstract] OR \"oxidative phosphorylation\"[Title/Abstract] OR UPRmt[Title/Abstract] OR mtDNA[Title/Abstract] OR cristae[Title/Abstract] OR cardiolipin[Title/Abstract] OR \"Caenorhabditis elegans\"[Title/Abstract] OR \"C. elegans\"[Title/Abstract] OR \"C elegans\"[Title/Abstract] OR aging[Title/Abstract] OR ageing[Title/Abstract] OR longevity[Title/Abstract] OR lifespan[Title/Abstract] OR \"life span\"[Title/Abstract] OR healthspan[Title/Abstract] OR \"health span\"[Title/Abstract] OR senescence[Title/Abstract] OR senescent[Title/Abstract] OR geroscience[Title/Abstract] OR rejuvenation[Title/Abstract] OR \"biological age\"[Title/Abstract] OR \"epigenetic age\"[Title/Abstract] OR \"aging clock\"[Title/Abstract] OR lipid*[Title/Abstract] OR phospholipid*[Title/Abstract] OR phosphoinositide*[Title/Abstract] OR PIP2[Title/Abstract] OR PIP3[Title/Abstract] OR sphingolipid*[Title/Abstract] OR ceramide*[Title/Abstract] OR \"fatty acid*\"[Title/Abstract] OR cholesterol[Title/Abstract] OR sterol*[Title/Abstract] OR triglyceride*[Title/Abstract] OR cardiolipin[Title/Abstract]) AND ((\"2026-10-28\"[Date - Publication] : \"2026-12-12\"[Date - Publication]) OR (\"2026-10-28\"[Entrez Date] : \"2026-12-12\"[Entrez Date]))",
       "family": "pubmed",
       "topics": [
         "mitochondria",
@@ -497,9 +496,10 @@
       ]
     },
     "Europe PMC / 衰老与长寿": {
-      "status": "failed",
-      "error": "TimeoutError",
-      "fetched": 0
+      "status": "partial",
+      "fetched": 10000,
+      "available": 33786,
+      "query": "(TITLE_ABS:aging OR TITLE_ABS:ageing OR TITLE_ABS:longevity OR TITLE_ABS:lifespan OR TITLE_ABS:\"life span\" OR TITLE_ABS:healthspan OR TITLE_ABS:\"health span\" OR TITLE_ABS:senescence OR TITLE_ABS:senescent OR TITLE_ABS:geroscience OR TITLE_ABS:rejuvenation OR TITLE_ABS:\"biological age\" OR TITLE_ABS:\"epigenetic age\" OR TITLE_ABS:\"aging clock\") AND (FIRST_PDATE:[2026-10-28 TO 2026-12-12] OR FIRST_IDATE:[2026-10-28 TO 2026-12-12] OR UPDATE_DATE:[2026-10-28 TO 2026-12-12]) AND (SRC:MED OR SRC:PMC OR SRC:PPR)"
     }
   }
 }
