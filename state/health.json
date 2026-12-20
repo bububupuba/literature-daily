@@ -1,11 +1,20 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "pending_report_dates": [],
   "uncertain_report_dates": [],
   "latest_report": "2026-10-30",
   "retrieval_blocked": true,
-  "last_retrieval_attempt": "2026-12-19",
+  "last_retrieval_attempt": "2026-12-20",
   "source_problems": [
-    "检索尚未完成"
+    "Europe PMC / 线粒体生物学",
+    "Europe PMC / 衰老与长寿",
+    "biorxiv",
+    "medrxiv",
+    "Crossref期刊 / 线粒体生物学",
+    "Crossref期刊 / 衰老与长寿",
+    "Europe PMC / 脂质生物学",
+    "Crossref期刊 / 脂质生物学",
+    "Research Square / Crossref",
+    "PubMed / 四方向"
   ]
 }
